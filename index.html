@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Laboral Venezolana</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Calculadora Laboral Venezolana</h1>
+  <p>Sube un recibo de pago en JPG, PNG o PDF para calcular automáticamente:</p>
+
+  <ul>
+    <li>Asignaciones</li>
+    <li>Deducciones</li>
+    <li>Neto a pagar</li>
+    <li>Salario diario</li>
+    <li>Prestaciones sociales</li>
+  </ul>
+
+  <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.pdf">
+
+  <button onclick="procesarArchivo()">Analizar Recibo</button>
+
+  <div id="loading"></div>
+
+  <div id="resultado"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
